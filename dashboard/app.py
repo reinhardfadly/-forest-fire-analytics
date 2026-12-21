@@ -9,11 +9,11 @@ st.set_page_config(
 )
 
 # Load data
-df = pd.read_csv("forestfires_processed.csv")
-monthly = pd.read_csv("monthly_analysis.csv")
-predictions = pd.read_csv("dashboard_predictions.csv")
-importance = pd.read_csv("feature_importance.csv")
-model_comparison = pd.read_csv("model_comparison.csv")
+df = pd.read_csv("data/forestfires_processed.csv")
+monthly = pd.read_csv("data/monthly_analysis.csv")
+predictions = pd.read_csv("data/dashboard_predictions.csv")
+importance = pd.read_csv("data/feature_importance.csv")
+model_comparison = pd.read_csv("data/model_comparison.csv")
 
 st.title("Forest Fire Analytics Dashboard")
 st.caption("Forest Management and Fire Prevention | Montesinho Natural Park, Portugal")
